@@ -57524,9 +57524,16 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "sewa_price": null,
     "sewa_label": null,
-    "highlights": [],
+    "highlights": [
+      "Lot tanah pertanian 50,838 sqft (1.167 ekar)",
+      "Banglo 1 tingkat sedia ada di atas tanah",
+      "20 pokok durian, rambutan dan ciku",
+      "Hakmilik Leasehold hingga 13 Jun 2110",
+      "Mukim Jelutong, Gelang Patah, Iskandar Puteri",
+      "Harga RM1,500,000 (nego) - RM30 psf"
+    ],
     "pelan": [],
-    "description": "Tanah 50,838 sqft (1.167 ekar) di Gelang Patah, Johor Bahru, Johor dijual pada RM1,500,000. Hakmilik: Leasehold. Sekatan: Rezab Melayu. Anggaran RM30 sekaki persegi.",
+    "description": "Lot tanah pertanian 50,838 sqft (1.167 ekar) di Gelang Patah, Iskandar Puteri, Johor Bahru dijual pada RM1,500,000 (nego). Hakmilik Leasehold (hingga 13 Jun 2110), Rezab Melayu, kategori Pertanian, mukim Jelutong. Di atas tanah terdapat banglo 1 tingkat berpagar serta 20 pokok durian, rambutan dan ciku. Sesuai untuk kediaman kampung atau pelaburan tanah di kawasan membangun Iskandar Puteri. Harga RM1,500,000 nego, kira-kira RM30 sekaki persegi.",
     "amenities": [],
     "nearby": [],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Gelang%20Patah%2C%20Johor%20Bahru%2C%20Johor",
