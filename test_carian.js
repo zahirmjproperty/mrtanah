@@ -82,3 +82,25 @@ console.log("kad:", kad(), "| kira:", kira());
 console.log("\n=== reset ===");
 els.clearBtn.dispatch("click");
 console.log("kad:", kad(), "| kira:", kira());
+
+console.log("\n=== harga maksima: pilih RM500k (dispatch change) ===");
+if (!els.maxPrice.options.length) throw new Error("maxPrice tiada opsyen — pengisi app.js tidak berjalan");
+els.maxPrice.value = "500000";
+els.maxPrice.dispatch("change");
+const jangka500 = 358; // kad projek selepas dedupe (disahkan 2/12/2026)
+if (!kira().includes(String(jangka500))) throw new Error("filter harga maks RM500k gagal: " + kira());
+console.log("kad:", kad(), "| kira:", kira(), "| opsyen:", els.maxPrice.options.length);
+
+console.log("\n=== harga maksima: RM1 juta ===");
+els.maxPrice.value = "1000000";
+els.maxPrice.dispatch("change");
+if (!kira().includes("567")) throw new Error("filter harga maks RM1j gagal: " + kira());
+console.log("kad:", kad(), "| kira:", kira());
+
+console.log("\n=== harga maksima: reset ===");
+els.clearBtn.dispatch("click");
+els.maxPrice.dispatch("change");
+if (!kira().includes("1163")) throw new Error("reset harga maks gagal: " + kira());
+console.log("kad:", kad(), "| kira:", kira());
+
+console.log("\nSEMUA UJIAN HARGA MAKSIMA LULUS");
