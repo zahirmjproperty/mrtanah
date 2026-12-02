@@ -232,7 +232,7 @@ h1,h2,h3,h4{font-family:var(--head);margin:0;line-height:1.15;letter-spacing:-.0
 }
 .deal-tab.active{background:linear-gradient(135deg,var(--gold-pale),var(--gold) 60%,var(--gold-dark));
   color:#0A1510;box-shadow:0 8px 24px rgba(74,124,63,.30);}
-.search-form{display:grid;grid-template-columns:1.7fr 1fr 1fr auto;gap:12px;align-items:end}
+.search-form{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr auto;gap:12px;align-items:end}
 .f{display:flex;flex-direction:column;gap:6px;position:relative}
 .f-ico{position:absolute;left:14px;bottom:15px;width:19px;height:19px;pointer-events:none;opacity:.75}
 .f-ico svg{width:19px;height:19px;stroke:var(--gold);fill:none;stroke-width:1.7}
@@ -431,7 +431,7 @@ footer h4{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:va
 }
 @media (max-width:1180px){
   .nav a{padding:9px 9px;font-size:.83rem}
-  .search-form{grid-template-columns:1.4fr 1fr 1fr auto}
+  .search-form{grid-template-columns:1.4fr 1fr 1fr 1fr auto}
   .search-form .f-bilik{display:none}
 }
 @media (max-width:1024px){
@@ -625,13 +625,17 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
                       <span class="sr">Negeri</span>
                       <select id="stateFilter"><option value="">Semua Negeri</option></select>
                     </label>
+                    <label class="f">
+                      <span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 7H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+                      <span class="sr">Harga maksima</span>
+                      <select id="maxPrice"><option value="">Harga Maks</option></select>
+                    </label>
                     <button class="btn btn-gold btn-search" type="submit">
                       Cari Aset
                       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </button>
                   </form>
                   <div style="display:none">
-                    <select id="maxPrice"><option value="">Harga Maks</option></select>
                     <select id="bedFilter"><option value="">Bilik</option></select>
                     <select id="tenureFilter"><option value="">Pegangan</option></select>
                     <select id="sortSelect"><option value="newest">Terkini</option></select>
@@ -881,7 +885,7 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
 
 <!-- ===== LISTING DATA + APP RENDER ===== -->
 <script src="data/listings.js?v=96f665fd"></script>
-<script src="app.js?v=55"></script>
+<script src="app.js?v=56"></script>
 <script src="assets/fasa1.js?v=1"></script>
 <script src="assets/ali-config.js?v=1"></script>
 <script src="assets/ali-chat.js?v=6"></script>

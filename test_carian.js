@@ -4,12 +4,12 @@ const fs = require("fs");
 function El(tag, attrs = {}) {
   const e = {
     tagName: tag.toUpperCase(), children: [], _attrs: { ...attrs }, value: "", textContent: "",
-    style: {}, dataset: {}, hidden: false,
+    style: {}, dataset: {}, hidden: false, options: [],
     classList: { _s: new Set(), add(c){this._s.add(c)}, remove(c){this._s.delete(c)},
       toggle(c, on){ on ? this._s.add(c) : this._s.delete(c) }, contains(c){return this._s.has(c)} },
-    set innerHTML(v) { this._html = v; this.children = [];
-      const m = /<option value="">([^<]*)<\/option>/.exec(v || "");
-      if (m) { const o = El("option"); o.value = ""; o.textContent = m[1]; this.children.push(o); } },
+    set innerHTML(v) { this._html = v; this.children = []; this.options = [];
+      const re2 = /<option value="([^"]*)">([^<]*)<\/option>/g; let m;
+      while ((m = re2.exec(v || ""))) { const o = El("option"); o.value = m[1]; o.textContent = m[2]; this.children.push(o); this.options.push(o); } },
     get innerHTML() { return this._html || ""; },
     appendChild(c) { this.children.push(c); return c; },
     addEventListener(t, f) { ((this._ev = this._ev || {})[t] = this._ev?.[t] || []).push(f); },

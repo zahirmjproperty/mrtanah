@@ -295,6 +295,40 @@ if (gridEl) {
   const minI0 = document.getElementById("minPrice"), maxI0 = document.getElementById("maxPrice");
   if (minI0) minI0.value = min;
   if (maxI0) maxI0.value = max;
+
+  // Harga maksima (borang hero) — bucket ikut tab urus niaga (JUAL vs SEWA)
+  const MAX_BUCKETS_JUAL = [
+    { v: "300000", lbl: "RM300k dan ke bawah" },
+    { v: "500000", lbl: "RM500k" },
+    { v: "750000", lbl: "RM750k" },
+    { v: "1000000", lbl: "RM1 juta" },
+    { v: "1500000", lbl: "RM1.5 juta" },
+    { v: "2000000", lbl: "RM2 juta" },
+    { v: "3000000", lbl: "RM3 juta" },
+    { v: "5000000", lbl: "RM5 juta" },
+    { v: "10000000", lbl: "RM10 juta" },
+    { v: "20000000", lbl: "RM20 juta" }
+  ];
+  const MAX_BUCKETS_SEWA = [
+    { v: "2000", lbl: "RM2,000" },
+    { v: "5000", lbl: "RM5,000" },
+    { v: "10000", lbl: "RM10,000" },
+    { v: "20000", lbl: "RM20,000" },
+    { v: "50000", lbl: "RM50,000" }
+  ];
+  const maxSel = document.getElementById("maxPrice");
+  const isiMaxPrice = () => {
+    if (!maxSel) return;
+    const cur = max;
+    maxSel.innerHTML = '<option value="">Harga Maks</option>';
+    (deal === "SEWA" ? MAX_BUCKETS_SEWA : MAX_BUCKETS_JUAL).forEach(b => {
+      const o = document.createElement("option");
+      o.value = b.v; o.textContent = b.lbl;
+      maxSel.appendChild(o);
+    });
+    maxSel.value = [...maxSel.options].some(o => o.value === cur) ? cur : "";
+  };
+  isiMaxPrice();
   const sortI0 = document.getElementById("sortSelect");
   if (sortI0) sortI0.value = sort;
 
@@ -314,6 +348,12 @@ if (gridEl) {
   dealBtns.forEach(b => b.addEventListener("click", () => {
     deal = b.dataset.deal || "";
     setDealTab();
+    // Tukar tab urus niaga: kosongkan harga & isi semula bucket harga maksima
+    min = max = "";
+    const mnR = document.getElementById("minPrice"), mxR = document.getElementById("maxPrice");
+    if (mnR) mnR.value = "";
+    if (mxR) mxR.value = "";
+    isiMaxPrice();
     apply();
   }));
   document.getElementById("clearBtn").addEventListener("click", () => {
