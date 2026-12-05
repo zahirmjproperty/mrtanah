@@ -57575,7 +57575,7 @@ window.LISTINGS = [
       "Limau Kasturi (15 pokok)",
       "Petai (2 pokok)",
       "Manggis (1 pokok)",
-      "Ada bekalan air (dari anak sungai)"
+      "Ada bekalan air (dari air mata air)"
     ],
     "pelan": [],
     "description": "Tanah 1.35 ekar di Sungai Lui, Hulu Langat, Selangor dijual pada RM440,000. Hakmilik: Freehold. Sekatan: Malay Reserved. Anggaran RM7 sekaki persegi.",
