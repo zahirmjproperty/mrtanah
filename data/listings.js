@@ -57508,11 +57508,11 @@ window.LISTINGS = [
     "sewa_label": null,
     "highlights": [
       "Individual Title",
-      "Berpotensi untuk pembangunan tapak khemah, chalet, pusat rekreasi atau inap",
       "Dalam kawasan tanah ada sungai",
       "Infra ready",
-      "Tanah dijaga dengan baik",
-      "Suasana tenang dan nyaman"
+      "Tanah di jaga dgn baik",
+      "Suasana tenang dan nyaman",
+      "Berpotensi untuk pembangunan tapak khemah, chalet, pusat relreasi atau inap"
     ],
     "pelan": [],
     "description": "Tanah 1.0 ekar di Batu 24½ Hulu Lui, Hulu Langat, Selangor dijual pada RM730,000. Hakmilik: Freehold. Sekatan: Malay Reserved. Anggaran RM17 sekaki persegi.",
@@ -57571,11 +57571,11 @@ window.LISTINGS = [
     "highlights": [
       "Individual Title",
       "Dusun Durian ada anak sungai",
-      "Durian Musang King, Duri Hitam (25 pokok)",
+      "Durian Musang King , Duri Hitam (25 pokok)",
       "Limau Kasturi (15 pokok)",
       "Petai (2 pokok)",
       "Manggis (1 pokok)",
-      "Ada bekalan air"
+      "Ada bekalan air (dari anak sungai)"
     ],
     "pelan": [],
     "description": "Tanah 1.35 ekar di Sungai Lui, Hulu Langat, Selangor dijual pada RM440,000. Hakmilik: Freehold. Sekatan: Malay Reserved. Anggaran RM7 sekaki persegi.",
@@ -57632,12 +57632,12 @@ window.LISTINGS = [
     "sewa_price": null,
     "sewa_label": null,
     "highlights": [
-      "Rezab Melayu",
-      "Kategori penggunaan tanah: Pertanian",
+      "Rezab melayu",
+      "Kategori pengunaan tanah : Pertanian",
       "Geran individu",
       "1 penama",
-      "Tanah lapisan ke-2, ada rezab jalan",
-      "Zoning perumahan"
+      "tanah lapisan ke2, ada rezab jalan",
+      "zoning perumahan"
     ],
     "pelan": [],
     "description": "Tanah 1 ekar di TBS, Gombak, Selangor dijual pada RM4,999,000. Hakmilik: Freehold. Sekatan: Rezab Melayu. Anggaran RM115 sekaki persegi.",
@@ -57689,8 +57689,8 @@ window.LISTINGS = [
     "sewa_label": null,
     "highlights": [
       "Dah siap pagar",
-      "Individual Title",
-      "Sistem air dah masuk"
+      "Sistem air pon dah masuk",
+      "Individual Tittle"
     ],
     "pelan": [],
     "description": "Tanah 5400 sqft di Kampung Sungai Kantan, Kajang, Selangor dijual pada RM628,000. Hakmilik: Freehold. Anggaran RM116 sekaki persegi.",
@@ -57744,12 +57744,12 @@ window.LISTINGS = [
     "sewa_price": null,
     "sewa_label": null,
     "highlights": [
-      "Located beside SILK Highway with excellent visibility",
-      "Zoning: Commercial land, 62,726 sqft",
+      "Zoning - Commercial Land Area : 62,726sqft",
       "High daily traffic flow, strong exposure for business branding",
       "Open land suitable for multiple commercial purposes",
       "Easy access via nearby exits and connecting roads",
-      "Suitable for petrol station, food court, nursery, storage yard, lorry parking, cabin office, temporary business setup"
+      "Suitable for petrol station,food court, nursery, storage yard, lorry parking, cabin office, temporary business setup",
+      "Located beside SILK Highway with excellent visibility"
     ],
     "pelan": [],
     "description": "Tanah 62,726 sqft di Tol Sungai Ramal, Kajang, Selangor ditawarkan untuk disewa pada RM32,000 / bulan. Sekatan: Open. Anggaran RM1 sekaki persegi sebulan.",
