@@ -2556,6 +2556,7 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1j1DUeMqWyBu1BSbG4iCFwPQV-uhPDdq7=w1000"
     ],
     "video": "https://youtube.com/shorts/QgTCg0tRMOk",
+    "videos": ["https://youtube.com/shorts/QgTCg0tRMOk", "https://youtube.com/shorts/az7nv0aUrAw"],
     "active": true
   },
   {
