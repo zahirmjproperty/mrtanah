@@ -20,11 +20,18 @@ syncListingBox();
 
 // ---- bahagian bersyarat ----
 const jenisRadios = document.querySelectorAll('input[name="jenisPembeli"]');
+function renumber(){
+  let n = 0;
+  document.querySelectorAll('.bp-card[data-step]').forEach(c => {
+    if (c.style.display !== 'none') { n += 1; const el = c.querySelector('.num'); if (el) el.textContent = String(n).padStart(2, '0'); }
+  });
+}
 function syncSections(){
   const v = (document.querySelector('input[name="jenisPembeli"]:checked') || {}).value || '';
   const syarikat = v === 'Syarikat / Pemaju' || v === 'Wakil / Ejen / Perunding';
   document.getElementById('secSyarikat').style.display = syarikat ? '' : 'none';
   document.getElementById('secWakil').style.display = v === 'Wakil / Ejen / Perunding' ? '' : 'none';
+  renumber();
   syncWarn();
 }
 jenisRadios.forEach(r => r.addEventListener('change', syncSections));
@@ -101,12 +108,13 @@ document.getElementById('bpForm').addEventListener('submit', async (ev) => {
     });
     const data = await resp.json();
     if (data.ok) {
+      const emelHantar = val('emel').trim();
       document.getElementById('bpForm').querySelectorAll('input,select,textarea').forEach(el => {
         if (el.type === 'checkbox' || el.type === 'radio') el.checked = false; else if (el.type !== 'file') el.value = '';
       });
       syncSections();
-      msg(true, '✅ <b>Borang diterima.</b> Rujukan anda: <b>' + data.ref + '</b>. Salinan ringkasan telah diemel kepada ' + val('emel').trim() +
-        '.<br><br>Langkah seterusnya: pengesahan identiti, kemudian Perjanjian Kerahsiaan &amp; Non-Circumvention sebelum salinan geran dilepaskan.' +
+      msg(true, '✅ <b>Borang diterima.</b> Rujukan anda: <b>' + data.ref + '</b>. Salinan ringkasan telah diemel kepada <b>' + emelHantar + '</b>.' +
+        '<br><br>Langkah seterusnya: pengesahan identiti, kemudian Perjanjian Kerahsiaan &amp; Non-Circumvention sebelum salinan geran dilepaskan.' +
         (data.flags && data.flags.length ? '<br><br>Untuk mempercepatkan: ' + data.flags.join(', ') + '.' : ''));
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
