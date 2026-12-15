@@ -613,6 +613,27 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
 .pdp{font-size:.78rem;color:var(--muted);line-height:1.65;margin-top:12px}
 .pdp a{color:var(--gold-pale);text-decoration:underline}
 
+
+/* Nav mobil halaman borang (dark header) — guna corak yang sama seperti laman lain:
+   submenu dilipat sebagai senarai bertingkat; caret disembunyikan. */
+@media (max-width:1024px){
+  .nav-l.is-open{display:flex}
+  .nav-l .drop{position:static;width:100%}
+  .nav-l .drop-btn{
+    width:100%;justify-content:space-between;padding:12px 10px;
+    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+    border-top:1px solid rgba(179,140,74,.22);border-radius:0;background:none;
+  }
+  .nav-l .drop-btn .caret{display:none}
+  .nav-l .drop-menu{
+    position:static;opacity:1;visibility:visible;transform:none;
+    min-width:0;border:0;box-shadow:none;padding:0 0 4px 8px;background:none;
+    display:none;
+  }
+  .nav-l .drop[data-open="true"] .drop-menu{display:block}
+  .nav-l .drop-menu a{padding:10px 12px}
+}
+
 </style>
 </head>
 <body>
@@ -1099,6 +1120,6 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
 </a>
 
 <script>window.BP_WEBHOOK = "https://script.google.com/macros/s/AKfycbwALwqMZw2MW2cDjglZ8eqQSOcpJjL4A53-pEy-Grbln_Qw8zclqZkz8ZuSp6THxD_b/exec";</script>
-<script src="/preview/pengesahan-pembeli.js?v=6"></script>
+<script src="/preview/pengesahan-pembeli.js?v=7"></script>
 </body>
 </html>

@@ -136,10 +136,35 @@ document.getElementById('bpForm').addEventListener('submit', async (ev) => {
   btn.textContent = 'Hantar borang pengesahan';
 });
 
+// ---- nav: dropdown (Pembeli / Pemilik & Ejen) ----
+document.querySelectorAll('.drop').forEach(function(drop){
+  var btn = drop.querySelector('.drop-btn');
+  if (!btn) return;
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = drop.getAttribute('data-open') !== 'true';
+    document.querySelectorAll('.drop').forEach(function(d){
+      d.setAttribute('data-open','false');
+      var b = d.querySelector('.drop-btn'); if (b) b.setAttribute('aria-expanded','false');
+    });
+    drop.setAttribute('data-open', String(open));
+    btn.setAttribute('aria-expanded', String(open));
+  });
+});
+document.addEventListener('click', function(e){
+  if (e.target.closest && e.target.closest('.drop')) return;
+  document.querySelectorAll('.drop').forEach(function(d){
+    d.setAttribute('data-open','false');
+    var b = d.querySelector('.drop-btn'); if (b) b.setAttribute('aria-expanded','false');
+  });
+});
+
 // ---- nav mobil ----
 const burger = document.getElementById('burger');
 if (burger) burger.addEventListener('click', () => {
-  const open = document.body.classList.toggle('drawer-open');
+  const nav = document.querySelector('.nav-l');
+  const open = nav ? !nav.classList.contains('is-open') : false;
+  if (nav) nav.classList.toggle('is-open', open);
   burger.setAttribute('aria-expanded', open ? 'true' : 'false');
   const d = document.getElementById('drawer'); if (d) d.classList.toggle('is-open', open);
 });

@@ -149,6 +149,29 @@ def options(name, opts, *, multiple=False, wide=False, hint=""):
     return f'        <div class="chips{" wide" if wide else ""}">{items}\n        </div>\n        {h}'
 
 
+MOBILE_NAV_CSS = """
+/* Nav mobil halaman borang (dark header) — guna corak yang sama seperti laman lain:
+   submenu dilipat sebagai senarai bertingkat; caret disembunyikan. */
+@media (max-width:1024px){
+  .nav-l.is-open{display:flex}
+  .nav-l .drop{position:static;width:100%}
+  .nav-l .drop-btn{
+    width:100%;justify-content:space-between;padding:12px 10px;
+    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+    border-top:1px solid rgba(179,140,74,.22);border-radius:0;background:none;
+  }
+  .nav-l .drop-btn .caret{display:none}
+  .nav-l .drop-menu{
+    position:static;opacity:1;visibility:visible;transform:none;
+    min-width:0;border:0;box-shadow:none;padding:0 0 4px 8px;background:none;
+    display:none;
+  }
+  .nav-l .drop[data-open="true"] .drop-menu{display:block}
+  .nav-l .drop-menu a{padding:10px 12px}
+}
+"""
+
+
 HTML = f"""<!DOCTYPE html>
 <html lang="ms">
 <head>
@@ -173,6 +196,7 @@ HTML = f"""<!DOCTYPE html>
 <style>
 {THEME}
 {FORM_CSS}
+{MOBILE_NAV_CSS}
 </style>
 </head>
 <body>
@@ -480,7 +504,7 @@ HTML = f"""<!DOCTYPE html>
 </a>
 
 <script>window.BP_WEBHOOK = "{WEBHOOK}";</script>
-<script src="pengesahan-pembeli.js?v=6"></script>
+<script src="pengesahan-pembeli.js?v=7"></script>
 </body>
 </html>
 """
@@ -499,8 +523,8 @@ def _step(m):
 HTML = _re.sub(r'<div class="bp-card"', _step, HTML)
 # preview: pautan relatif mesti rujuk akar laman (preview/ tiada subfolder site)
 if not LIVE:
-    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=6">',
-                        '<script src="/preview/pengesahan-pembeli.js?v=6">')
+    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=7">',
+                        '<script src="/preview/pengesahan-pembeli.js?v=7">')
     HTML = HTML.replace('<a role="menuitem" href="pengesahan-pembeli.html">',
                         '<a role="menuitem" href="/preview/pengesahan-pembeli.html">')
     HTML = HTML.replace('<li><a href="pengesahan-pembeli.html">',
