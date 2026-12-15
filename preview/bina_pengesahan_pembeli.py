@@ -159,7 +159,7 @@ MOBILE_NAV_CSS = """
     padding:8px 16px 16px;border-top:1px solid rgba(179,140,74,.22);
     border-bottom:1px solid rgba(179,140,74,.22);
     background:rgba(5,15,13,.985);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
-    box-shadow:0 26px 50px rgba(0,0,0,.6);max-height:70vh;overflow:auto;
+    box-shadow:0 26px 50px rgba(0,0,0,.6);max-height:80vh;overflow:auto;
   }
   .nav-l.is-open a{border-radius:10px}
   .hdr{position:relative}
