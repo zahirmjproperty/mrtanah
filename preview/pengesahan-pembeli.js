@@ -66,6 +66,16 @@ document.getElementById('bpForm').addEventListener('submit', async (ev) => {
   if (!/^[0-9+\-\s()]{9,}$/.test(val('tel').trim())) errs.push('no. telefon yang sah');
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('emel').trim())) errs.push('emel yang sah');
   if (!checkedVal('jenisPembeli')) errs.push('jenis pembeli');
+  const jp = checkedVal('jenisPembeli');
+  if (jp === 'Syarikat / Pemaju' || jp === 'Wakil / Ejen / Perunding') {
+    if (!val('syarikatNama').trim()) errs.push('nama syarikat');
+    if (!/^[0-9A-Za-z\-]{6,}$/.test(val('syarikatSsm').trim())) errs.push('no. pendaftaran SSM syarikat');
+  }
+  if (jp === 'Wakil / Ejen / Perunding') {
+    if (!val('wakilNama').trim()) errs.push('nama wakil');
+    if (!val('pembeliSebenar').trim()) errs.push('nama pembeli sebenar');
+    if (!checkedVal('mandat')) errs.push('status mandat / surat kuasa');
+  }
   if (ack.length < 7) errs.push('semua ' + 7 + ' pengakuan (baru ' + ack.length + ')');
   if (!val('ackName').trim()) errs.push('tandatangan nama');
   if (errs.length) { msg(false, '⚠️ Sila lengkapkan: <b>' + errs.join('</b>, <b>') + '</b>.'); return; }

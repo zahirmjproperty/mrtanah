@@ -478,7 +478,7 @@ HTML = f"""<!DOCTYPE html>
 </a>
 
 <script>window.BP_WEBHOOK = "{WEBHOOK}";</script>
-<script src="pengesahan-pembeli.js?v=4"></script>
+<script src="pengesahan-pembeli.js?v=5"></script>
 </body>
 </html>
 """
@@ -497,8 +497,8 @@ def _step(m):
 HTML = _re.sub(r'<div class="bp-card"', _step, HTML)
 # preview: pautan relatif mesti rujuk akar laman (preview/ tiada subfolder site)
 if not LIVE:
-    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=4">',
-                        '<script src="/preview/pengesahan-pembeli.js?v=4">')
+    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=5">',
+                        '<script src="/preview/pengesahan-pembeli.js?v=5">')
     HTML = HTML.replace("<head>", '<head>\n<base href="/">', 1)
 
 target.parent.mkdir(parents=True, exist_ok=True)
