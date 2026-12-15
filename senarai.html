@@ -529,6 +529,15 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
       <a href="projek-baharu/">Projek Baharu</a>
       <a href="komersial/">Komersial &amp; Industri</a>
       <a href="artikel/">Artikel</a>
+      <div class="drop" id="dropPembeli" data-open="false">
+        <button type="button" class="drop-btn" id="dropBtnPembeli" aria-expanded="false" aria-haspopup="true" aria-controls="dropMenuPembeli">
+          Pembeli
+          <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="drop-menu" id="dropMenuPembeli" role="menu" aria-labelledby="dropBtnPembeli">
+          <a role="menuitem" href="pengesahan-pembeli.html">Maklumat Pembeli</a>
+        </div>
+      </div>
       <div class="drop" id="drop" data-open="false">
         <button type="button" class="drop-btn" id="dropBtn" aria-expanded="false" aria-haspopup="true" aria-controls="dropMenu">
           Pemilik &amp; Ejen
@@ -1884,19 +1893,21 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
   chk(); window.addEventListener('scroll', chk, {passive:true});
 
   // Dropdown
-  var drop = document.getElementById('drop');
-  if (drop) {
-    var btn = document.getElementById('dropBtn');
+  ['drop','dropPembeli'].forEach(function(idDrop){
+    var drop = document.getElementById(idDrop);
+    if (!drop) return;
+    var btn = drop.querySelector('.drop-btn');
     btn?.addEventListener('click', function(e){
       e.stopPropagation();
       var open = drop.getAttribute('data-open') === 'true' ? false : true;
+      document.querySelectorAll('.drop').forEach(function(d){ d.setAttribute('data-open','false'); var b=d.querySelector('.drop-btn'); b?.setAttribute('aria-expanded','false'); });
       drop.setAttribute('data-open', String(open));
       btn.setAttribute('aria-expanded', String(open));
     });
     document.addEventListener('click', function(e){
       if (!drop.contains(e.target)) { drop.setAttribute('data-open','false'); btn?.setAttribute('aria-expanded','false'); }
     });
-  }
+  });
 
   // Drawer
   var burger = document.getElementById('burger');

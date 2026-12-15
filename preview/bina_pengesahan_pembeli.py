@@ -26,10 +26,8 @@ FOOTER = FOOTER.replace(
     '<li><a href="serah-dokumen.html">Serah Dokumen</a></li>\n'
     '          <li><a href="pengesahan-pembeli.html">Maklumat Pembeli</a></li>')
 HEADER = HEADER.replace('<a href="/" class="is-active" aria-current="page">Utama</a>', '<a href="/">Utama</a>')
-HEADER = HEADER.replace(
-    '<a role="menuitem" href="serah-dokumen.html">Serah Dokumen</a>',
-    '<a role="menuitem" href="serah-dokumen.html">Serah Dokumen</a>\n'
-    '          <a role="menuitem" href="pengesahan-pembeli.html">Maklumat Pembeli</a>')
+# menu 'Pembeli' sudah ada dalam header templat index.html — tiada suntikan tambahan.
+
 
 FORM_CSS = r"""
 /* ---------- BORANG PENGESAHAN PEMBELI ---------- */

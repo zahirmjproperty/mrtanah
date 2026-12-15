@@ -233,7 +233,6 @@ function renderDetail(l) {
         <div class="detail-actions">
           <a class="btn btn-wa btn-block" href="https://wa.me/${WA}?text=${waMsg}" target="_blank" rel="noopener">📲 WhatsApp Saya — ${SITE.phone}</a>
           <a class="btn btn-call btn-block" href="tel:+${WA}">📞 Panggil ${SITE.phone}</a>
-          <a class="btn btn-maklumat" href="/pengesahan-pembeli.html?listing=${encodeURIComponent(l.tracking)}&tajuk=${encodeURIComponent(l.title || "")}">📄 Maklumat Pembeli</a>
           <a class="btn btn-share" href="https://wa.me/?text=${shareMsg}" target="_blank" rel="noopener">↗️ Kongsi Listing Ini</a>
         </div>
         <p class="detail-id">Rujukan: ${l.tracking}${l.date ? " · Dikemaskini " + l.date : ""}</p>
