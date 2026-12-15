@@ -649,3 +649,6 @@ h1,h2,h3,h4,.price,.card-title,.brand-text strong,.f1-hd{font-family:var(--font-
   }
   .nav .navdrop .menu a{padding:9px 10px;font-size:14px}
 }
+
+/* Mobil: caret submenu tidak bermakna (menu sentiasa terbuka) -> sembunyikan */
+@media (max-width:1000px){ .nav .navdrop>button .nav-car{display:none} }
