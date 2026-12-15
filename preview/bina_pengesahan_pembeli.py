@@ -21,6 +21,10 @@ WEBHOOK = CFG["webhook"]
 # header + footer diambil dari index.html supaya konsisten
 HEADER = INDEX[INDEX.find('<header class="hdr" id="hdr">'): INDEX.find("</header>") + 9]
 FOOTER = INDEX[INDEX.find("<footer>"): INDEX.find("</footer>") + 9]
+FOOTER = FOOTER.replace(
+    '<li><a href="serah-dokumen.html">Serah Dokumen</a></li>',
+    '<li><a href="serah-dokumen.html">Serah Dokumen</a></li>\n'
+    '          <li><a href="pengesahan-pembeli.html">Pengesahan Pembeli</a></li>')
 HEADER = HEADER.replace('<a href="/" class="is-active" aria-current="page">Utama</a>', '<a href="/">Utama</a>')
 HEADER = HEADER.replace(
     '<a role="menuitem" href="serah-dokumen.html">Serah Dokumen</a>',
