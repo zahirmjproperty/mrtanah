@@ -124,8 +124,7 @@ document.getElementById('bpForm').addEventListener('submit', async (ev) => {
       });
       syncSections();
       msg(true, '✅ <b>Borang diterima.</b> Rujukan anda: <b>' + data.ref + '</b>. Salinan ringkasan telah diemel kepada <b>' + emelHantar + '</b>.' +
-        '<br><br>Langkah seterusnya: pengesahan identiti, kemudian Perjanjian Kerahsiaan &amp; Non-Circumvention sebelum salinan geran dilepaskan.' +
-        (data.flags && data.flags.length ? '<br><br>Untuk mempercepatkan: ' + data.flags.join(', ') + '.' : ''));
+        '<br><br>Langkah seterusnya: pengesahan identiti, kemudian Perjanjian Kerahsiaan &amp; Non-Circumvention sebelum salinan geran dilepaskan.');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
       msg(false, '⚠️ ' + (data.error || 'Penghantaran gagal. Sila cuba lagi.'));
