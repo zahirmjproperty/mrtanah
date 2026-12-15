@@ -159,7 +159,7 @@ HTML = f"""<!DOCTYPE html>
 <meta name="robots" content="noindex, follow">
 <title>Borang Pengesahan Bakal Pembeli — Mr Tanah</title>
 <meta name="description" content="Borang pengesahan bakal pembeli Mr Tanah: sahkan identiti, tujuan dan kesediaan anda sebelum salinan geran tanah dikongsikan. Melindungi pembeli serius dan pemilik tanah.">
-<link rel="canonical" href="https://mrtanah.com/pengesahan-pembeli.html">
+<link rel="canonical" href="https://mrtanah.com/preview/pengesahan-pembeli.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mr Tanah">
 <meta property="og:title" content="Borang Pengesahan Bakal Pembeli — Mr Tanah">
@@ -510,5 +510,7 @@ if not LIVE:
     HTML = HTML.replace("<head>", '<head>\n<base href="/">', 1)
 
 target.parent.mkdir(parents=True, exist_ok=True)
+if LIVE:
+    HTML = HTML.replace("https://mrtanah.com/preview/pengesahan-pembeli.html", "https://mrtanah.com/pengesahan-pembeli.html")
 target.write_text(HTML, encoding="utf-8")
 print("tulis:", target, len(HTML), "bait")
