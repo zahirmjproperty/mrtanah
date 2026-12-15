@@ -921,6 +921,10 @@ body:has(.ali-panel.on) .wa-float{opacity:0;visibility:hidden;pointer-events:non
     btn?.addEventListener('click', function(e){
       e.stopPropagation();
       var open = drop.getAttribute('data-open') === 'true' ? false : true;
+      document.querySelectorAll('.drop').forEach(function(d){
+        d.setAttribute('data-open','false');
+        d.querySelector('.drop-btn')?.setAttribute('aria-expanded','false');
+      });
       drop.setAttribute('data-open', String(open));
       btn.setAttribute('aria-expanded', String(open));
     });
