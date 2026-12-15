@@ -478,12 +478,29 @@ HTML = f"""<!DOCTYPE html>
 </a>
 
 <script>window.BP_WEBHOOK = "{WEBHOOK}";</script>
-<script src="pengesahan-pembeli.js?v=1"></script>
+<script src="pengesahan-pembeli.js?v=4"></script>
 </body>
 </html>
 """
 
-target = SITE / ("pengesahan-pembeli.html" if "--live" in sys.argv else "preview/pengesahan-pembeli.html")
+LIVE = "--live" in sys.argv
+target = SITE / ("pengesahan-pembeli.html" if LIVE else "preview/pengesahan-pembeli.html")
+
+import re as _re, json as _json
+_cfg = _json.load(open("/home/ubuntu/zmp-docs/pengesahan-pembeli-config.json"))
+HTML = HTML.replace("{WEBHOOK}", _cfg["webhook"])
+# nombor bahagian dinamik (JS renumber() kendalikan bahagian tersembunyi)
+_n = [0]
+def _step(m):
+    _n[0] += 1
+    return '<div class="bp-card" data-step="%d"' % _n[0]
+HTML = _re.sub(r'<div class="bp-card"', _step, HTML)
+# preview: pautan relatif mesti rujuk akar laman (preview/ tiada subfolder site)
+if not LIVE:
+    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=4">',
+                        '<script src="/preview/pengesahan-pembeli.js?v=4">')
+    HTML = HTML.replace("<head>", '<head>\n<base href="/">', 1)
+
 target.parent.mkdir(parents=True, exist_ok=True)
 target.write_text(HTML, encoding="utf-8")
 print("tulis:", target, len(HTML), "bait")
