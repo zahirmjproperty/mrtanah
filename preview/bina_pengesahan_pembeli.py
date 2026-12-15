@@ -153,7 +153,16 @@ MOBILE_NAV_CSS = """
 /* Nav mobil halaman borang (dark header) — guna corak yang sama seperti laman lain:
    submenu dilipat sebagai senarai bertingkat; caret disembunyikan. */
 @media (max-width:1024px){
-  .nav-l.is-open{display:flex}
+  .nav-l.is-open{
+    display:flex;position:absolute;top:100%;left:0;right:0;z-index:500;
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:8px 16px 16px;border-top:1px solid rgba(179,140,74,.22);
+    border-bottom:1px solid rgba(179,140,74,.22);
+    background:rgba(5,15,13,.985);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+    box-shadow:0 26px 50px rgba(0,0,0,.6);max-height:70vh;overflow:auto;
+  }
+  .nav-l.is-open a{border-radius:10px}
+  .hdr{position:relative}
   .nav-l .drop{position:static;width:100%}
   .nav-l .drop-btn{
     width:100%;justify-content:space-between;padding:12px 10px;
@@ -504,7 +513,7 @@ HTML = f"""<!DOCTYPE html>
 </a>
 
 <script>window.BP_WEBHOOK = "{WEBHOOK}";</script>
-<script src="pengesahan-pembeli.js?v=7"></script>
+<script src="pengesahan-pembeli.js?v=8"></script>
 </body>
 </html>
 """
@@ -523,8 +532,8 @@ def _step(m):
 HTML = _re.sub(r'<div class="bp-card"', _step, HTML)
 # preview: pautan relatif mesti rujuk akar laman (preview/ tiada subfolder site)
 if not LIVE:
-    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=7">',
-                        '<script src="/preview/pengesahan-pembeli.js?v=7">')
+    HTML = HTML.replace('<script src="pengesahan-pembeli.js?v=8">',
+                        '<script src="/preview/pengesahan-pembeli.js?v=8">')
     HTML = HTML.replace('<a role="menuitem" href="pengesahan-pembeli.html">',
                         '<a role="menuitem" href="/preview/pengesahan-pembeli.html">')
     HTML = HTML.replace('<li><a href="pengesahan-pembeli.html">',
