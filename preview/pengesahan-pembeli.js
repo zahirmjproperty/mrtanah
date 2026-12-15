@@ -56,8 +56,8 @@ document.getElementById('bpForm').addEventListener('submit', async (ev) => {
   const errs = [];
   if (!val('nama').trim()) errs.push('nama penuh');
   if (!val('ic').trim()) errs.push('no. MyKad / pasport');
-  if (!/^[0-9+\\-\\s()]{9,}$/.test(val('tel').trim())) errs.push('no. telefon yang sah');
-  if (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(val('emel').trim())) errs.push('emel yang sah');
+  if (!/^[0-9+\-\s()]{9,}$/.test(val('tel').trim())) errs.push('no. telefon yang sah');
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('emel').trim())) errs.push('emel yang sah');
   if (!checkedVal('jenisPembeli')) errs.push('jenis pembeli');
   if (ack.length < 7) errs.push('semua ' + 7 + ' pengakuan (baru ' + ack.length + ')');
   if (!val('ackName').trim()) errs.push('tandatangan nama');
