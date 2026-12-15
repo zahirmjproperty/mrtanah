@@ -128,6 +128,9 @@ a { color: inherit; text-decoration: none; }
 .btn-outline:hover { background: var(--brand-soft); }
 .btn-outline-light { border: 1.5px solid rgba(255,255,255,.7); color: #fff; background: transparent; }
 .btn-outline-light:hover { background: rgba(255,255,255,.12); }
+.btn-maklumat { background: #fff; color: var(--brand-dark); border: 1.5px solid var(--brand); }
+.btn-maklumat:hover { background: var(--brand-soft); }
+.btn-maklumat::before { content: ""; }
 .btn-share { background: var(--bg); color: var(--muted); border: 1px solid var(--line); font-size: 13px; }
 .btn-share:hover { color: var(--ink); }
 .btn-submit {
