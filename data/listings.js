@@ -2556,7 +2556,9 @@ window.LISTINGS = [
       "https://lh3.googleusercontent.com/d/1j1DUeMqWyBu1BSbG4iCFwPQV-uhPDdq7=w1000"
     ],
     "video": "https://youtube.com/shorts/QgTCg0tRMOk",
-    "videos": ["https://youtube.com/shorts/QgTCg0tRMOk"],
+    "videos": [
+      "https://youtube.com/shorts/QgTCg0tRMOk"
+    ],
     "active": true
   },
   {
@@ -24817,7 +24819,16 @@ window.LISTINGS = [
     "source": "Mr Tanah",
     "date": "2026-11-19",
     "images": [
-      "https://lh3.googleusercontent.com/d/1CtQZVh0FK9Jwla-X7ZQDOPuUBpaYyoQl=w1000"
+      "https://lh3.googleusercontent.com/d/1CtQZVh0FK9Jwla-X7ZQDOPuUBpaYyoQl=w1000",
+      "https://lh3.googleusercontent.com/d/1iWujF1fX6kK4bB0u3hM1LhpXHdgHXLkv=w1000",
+      "https://lh3.googleusercontent.com/d/154PQePa8u4xNInQEwTfDKA2yqieYKHRx=w1000",
+      "https://lh3.googleusercontent.com/d/1OZtzQCyi3f9GsNRwdkQBvdzYVpoNxVrh=w1000",
+      "https://lh3.googleusercontent.com/d/1R3yn4ZMaly3XEYVP2yHzHCItSNFpCV19=w1000",
+      "https://lh3.googleusercontent.com/d/1RTUMn_ca8mQY7lUcdUzQqa5k98zqlfRe=w1000",
+      "https://lh3.googleusercontent.com/d/1C9711CG6fVznxC5XGNWmTRjs3uY6KG3g=w1000",
+      "https://lh3.googleusercontent.com/d/1nvJnP1N2rxdBo56HtIcFFTym6LicOo2r=w1000",
+      "https://lh3.googleusercontent.com/d/1ynh1eMHlWnpDVcRUpEfGtD7QGyMFFip1=w1000",
+      "https://lh3.googleusercontent.com/d/1WcDGMQgOCIxmFVkwUN-T7QBpJKz9wDEm=w1000"
     ],
     "video": "",
     "active": true
