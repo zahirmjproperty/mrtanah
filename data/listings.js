@@ -290,7 +290,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MT-0007",
-    "title": "Tanah Kelat Rendang Pekan Pahang",
+    "title": "Tanah Kelat Rendang Pekan Pahang — 84,066 sqft",
     "type": "Tanah",
     "location": "Kelat Rendang, Pahang",
     "state": "Pahang",
@@ -2658,7 +2658,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0031",
-    "title": "Lot Bangunan Kg Paya, Port Dickson",
+    "title": "Lot Bangunan Kg Paya Port Dickson — 6,124 sqft",
     "type": "Tanah",
     "location": "Kg Paya, Port Dickson, Negeri Sembilan",
     "state": "Negeri Sembilan",
@@ -24073,7 +24073,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0511",
-    "title": "Strategik Mudah Akses Tanah Lot Banglo Jalan Tok Dagang Sg Merab Luar Sepang",
+    "title": "Tanah Lot Banglo Jalan Tok Dagang Sg Merab — 7,028 sqft",
     "type": "Tanah",
     "location": "Bangi, Selangor",
     "state": "Selangor",
@@ -38089,7 +38089,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0821",
-    "title": "TANAH & RIMBA RESORT VILLAN NAK DIJUAL",
+    "title": "Tanah dan Rimba Resort Hulu Langat — 126,324 sqft",
     "type": "Tanah",
     "location": "Hulu Langat, Selangor",
     "state": "Selangor",
@@ -41923,7 +41923,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0903",
-    "title": "Rimba Kemensah / Taman Melawati / Ampang / Taman Zooview / Kemensah Heights / The Reserve",
+    "title": "Tanah Rimba Kemensah Ampang — 15,392 sqft",
     "type": "Tanah",
     "location": "Ampang, Selangor",
     "state": "Selangor",
