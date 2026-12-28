@@ -173,6 +173,16 @@ a { color: inherit; text-decoration: none; }
 .badge-baru { background: var(--red); }
 .badge-promo { background: var(--amber); }
 .badge-proj { background: var(--purple); }
+/* Notis status tamat (TELAH DISEWAKAN / SOLD / BOOKED) — ditambah di atas butiran
+   supaya pembaca nampak serta-merta (arahan Zahir 28 Dis 2026). */
+.notis-tamat {
+  display: flex; gap: 10px; align-items: flex-start; margin: 0 0 18px;
+  padding: 14px 16px; border-radius: 12px; background: #FEE2E2;
+  border: 2px solid #B91C1C; color: #7F1D1D;
+  font-size: 15px; line-height: 1.5; font-weight: 600;
+}
+.notis-tamat strong { color: #991B1B; letter-spacing: .2px; }
+.notis-tamat-ikon { font-size: 18px; line-height: 1.2; }
 /* SOLD / BOOKED — listing kekal dipapar, hanya bertanda (arahan Zahir 10 Nov 2026) */
 .badge-sold { background: #B91C1C; }
 .badge-booked { background: #B45309; }

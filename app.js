@@ -75,7 +75,10 @@ function mediaHTML(l, link, extra = []) {
   const img = l.images && l.images.length ? l.images[0] : "";
   const badges = [];
   dealsOf(l).forEach(d => badges.push(`<span class="badge badge-${String(d).toLowerCase()}">${d}</span>`));
-  if (l.sold) badges.push('<span class="badge badge-sold">🔴 SOLD</span>');
+  // Arahan Zahir 28 Dis 2026: listing SEWA yang sudah disewa guna TELAH DISEWAKAN, bukan SOLD.
+  const sewaSahaja = dealsOf(l).some(d => String(d).trim().toUpperCase() === "SEWA")
+    && !dealsOf(l).some(d => /JUAL/i.test(String(d)));
+  if (l.sold) badges.push(`<span class="badge badge-sold">🔴 ${sewaSahaja ? "TELAH DISEWAKAN" : "SOLD"}</span>`);
   if (l.booked) badges.push('<span class="badge badge-booked">🟡 BOOKED</span>');
   if (l.status === "BARU") badges.push('<span class="badge badge-baru">BARU</span>');
   if (l.status === "PROMOSI") badges.push('<span class="badge badge-promo">⚡ PROMOSI</span>');
