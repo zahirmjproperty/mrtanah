@@ -18839,7 +18839,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0397",
-    "title": "[TANAH LOT VIEW CANTIK 🏠 Atas di Bukit & Corner]  Kampung Madhani EcohillBangi Lama ke Semenyih | sebelah SP Setia Eco Hill",
+    "title": "Tanah Lot View Cantik Bukit & Corner, Kg. Madhani, Bangi",
     "type": "Tanah",
     "location": "Bangi, Selangor",
     "state": "Selangor",
@@ -24700,7 +24700,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0525",
-    "title": "🔥For Sale - Tanah Lot Sungai Merab, Mukim Dengkil, Selangor.🔥",
+    "title": "Tanah Lot Sungai Merab, Mukim Dengkil, Sepang, Selangor",
     "type": "Tanah",
     "location": "Sepang, Selangor",
     "state": "Selangor",
@@ -25069,7 +25069,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0533",
-    "title": "FOR SALE    : Tanah Lot Kediaman, Sg Merab, Kajang For Sale 🔥",
+    "title": "Tanah Lot Kediaman, Sg Merab, Kajang, Selangor",
     "type": "Tanah",
     "location": "Kajang, Selangor",
     "state": "Selangor",
@@ -35574,7 +35574,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0767",
-    "title": "Tanah Kebun️ utk diJual 2.5ekar di Sg. Congkak Hulu Langat",
+    "title": "Tanah Kebun 2.5 Ekar di Sg. Congkak, Hulu Langat",
     "type": "Tanah",
     "location": "Hulu Langat, Selangor",
     "state": "Selangor",
@@ -38483,7 +38483,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0829",
-    "title": "🌳 FOR SALE : Tanah cantik Kebun Durian 2.7 Ekar @ Sungai Lui, Hulu Langat. Selangor.🌳",
+    "title": "Tanah Kebun Durian 2.7 Ekar di Sungai Lui, Hulu Langat",
     "type": "Tanah",
     "location": "Hulu Langat, Selangor",
     "state": "Selangor",
@@ -40068,7 +40068,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0863",
-    "title": "🌿 For Sale: Tanah Impian di Janda Baik – Sesuai untuk Chalet / Resort",
+    "title": "Tanah Impian di Janda Baik – Sesuai untuk Chalet / Resort",
     "type": "Tanah",
     "location": "Bentong, Pahang",
     "state": "Pahang",
@@ -40571,7 +40571,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0874",
-    "title": "🌿 FOR SALE: 5 Ekar Tanah Strategik di Janda Baik 🌿",
+    "title": "Tanah Strategik 5 Ekar di Janda Baik, Bentong",
     "type": "Tanah",
     "location": "Bentong, Pahang",
     "state": "Pahang",
@@ -42344,7 +42344,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0912",
-    "title": "✨ 1 Ekar Tanah+ Rumah @ Kg. Pulau Meranti, Sepang! ✨ ( Berdekatan Masjid Pulau Meranti)",
+    "title": "Tanah + Rumah 1 Ekar di Kg. Pulau Meranti, Sepang",
     "type": "Tanah",
     "location": "Sepang, Selangor",
     "state": "Selangor",
@@ -44262,7 +44262,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-0954",
-    "title": "🏡 Spacious Bungalow Lot in Mukim Labu – Malay Reserve",
+    "title": "Bungalow Lot Luas di Mukim Labu, Sepang (Malay Reserve)",
     "type": "Tanah",
     "location": "Sepang, Selangor",
     "state": "Selangor",
@@ -46903,7 +46903,7 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-1001",
-    "title": "‼️FOR RENT‼️ 2.5 Storey Semi Detached Factory with Office at Taman Saujana Teknologi Rawang",
+    "title": "Kilang Semi-D 2.5 Tingkat, Taman Saujana Teknologi, Rawang",
     "type": "Kilang",
     "location": "Rawang, Selangor",
     "state": "Selangor",
@@ -52035,9 +52035,9 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-1072",
-    "title": "AVAILABLE BANGLO LOT FOR SALE✅",
+    "title": "AVAILABLE BANGLO LOT FOR SALE",
     "type": "Tanah",
-    "location": "AVAILABLE BANGLO LOT FOR SALE✅",
+    "location": "AVAILABLE BANGLO LOT FOR SALE",
     "state": "Selangor",
     "price": 57,
     "price_label": "RM57",
@@ -52845,9 +52845,9 @@ window.LISTINGS = [
   },
   {
     "tracking": "MTCOA-1090",
-    "title": "Bungalow land corner lot for sale @ Taman Universiti❗️",
+    "title": "Bungalow land corner lot for sale @ Taman Universiti",
     "type": "Tanah",
-    "location": "Bungalow land corner lot for sale @ Taman Universiti❗️",
+    "location": "Bungalow land corner lot for sale @ Taman Universiti",
     "state": "Selangor",
     "price": 515000,
     "price_label": "RM515,000",
