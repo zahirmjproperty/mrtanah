@@ -61058,7 +61058,7 @@ window.LISTINGS = [
       "Tiang elektrik sedia ada di hadapan lot",
       "Sudah ada jiran membina rumah di lot bersebelahan",
       "Kawasan kejiranan yang sedang membangun",
-      "Sesuai untuk bina rumah banglo / rumah idaman keluarga",
+      "Bina rumah banglo / rumah idaman keluarga",
       "Pelaburan tanah kawasan Kuantan yang makin membangun"
     ],
     "pelan": [],
