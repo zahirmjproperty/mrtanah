@@ -61048,11 +61048,31 @@ window.LISTINGS = [
     "jenis": "JUAL",
     "sewa_price": null,
     "sewa_label": null,
-    "highlights": [],
+    "highlights": [
+      "Keluasan: 581 m² (±6,254 kaki persegi)",
+      "Status: Freehold Rezab Melayu",
+      "No. Lot: PT 148321",
+      "Hakmilik: HSM 94691",
+      "Mukim: Kuala Kuantan",
+      "Akses jalan sedia ada – terus sampai ke lot",
+      "Tiang elektrik sedia ada di hadapan lot",
+      "Sudah ada jiran membina rumah di lot bersebelahan",
+      "Kawasan kejiranan yang sedang membangun",
+      "Sesuai untuk bina rumah banglo / rumah idaman keluarga",
+      "Pelaburan tanah kawasan Kuantan yang makin membangun"
+    ],
     "pelan": [],
-    "description": "Tanah 6,254 sqft di Kg. Pandan, Mukim Kuala Kuantan, Kuantan, Pahang dijual pada RM170,000. Hakmilik: Freehold. Sekatan: Rezab Melayu. Anggaran RM27 sekaki persegi.",
-    "amenities": [],
-    "nearby": [],
+    "description": "Tanah lot banglo seluas 6,254 kaki persegi (581 m²) untuk dijual di Kg. Pandan, Mukim Kuala Kuantan, Kuantan, Pahang, bersebelahan Perumahan PPA1M Kg. Pandan. Hakmilik Freehold Rezab Melayu, No. Lot PT 148321. Akses jalan sedia ada terus sampai ke lot, tiang elektrik di hadapan lot, dan kawasan kejiranan sedang membangun. Sesuai untuk membina rumah banglo sendiri; Taman Tas ±4 km, UIAM Indera Mahkota ±12 km, Bandar Kuantan ±17 km dan UMPSA Gambang ±21 km. Harga RM170,000.",
+    "amenities": [
+      "Berhampiran laluan utama Kuantan Bypass – senang keluar masuk",
+      "Bersebelahan Perumahan PPA1M Kg. Pandan"
+    ],
+    "nearby": [
+      "Taman Tas – ±4km (8-9 minit)",
+      "UIAM Indera Mahkota – ±12km (12-13 minit)",
+      "Bandar Kuantan – ±17km (17-18 minit)",
+      "UMPSA Gambang – ±21km (19-20 minit)"
+    ],
     "map_url": "https://www.google.com/maps/search/?api=1&query=Kg.%20Pandan%2C%20Mukim%20Kuala%20Kuantan%2C%20Kuantan%2C%20Pahang",
     "project": "",
     "project_name": "",
